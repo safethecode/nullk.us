@@ -33,7 +33,7 @@ body:has([data-page-footer="hidden"]) > footer {
 
 * {
   box-sizing: border-box;
-  font-family: "Pretendard", sans-serif;
+  font-family: var(--font-pretendard, "Pretendard"), sans-serif;
 }
 
 .font-jetbrains-mono {

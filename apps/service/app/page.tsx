@@ -4,7 +4,7 @@ export default function Home() {
       <div className="flex flex-col items-center gap-5">
         <div className="flex flex-col gap-1.5 text-sm">
           <h1 className="font-medium">이 사이트는 이전되었습니다.</h1>
-          <p lang="en">This site has moved.</p>
+          <p>방문해주셔서 감사합니다.</p>
         </div>
         <a
           className="underline! text-xs underline-offset-4 transition-colors hover:text-neutral-700! focus-visible:outline-offset-4"

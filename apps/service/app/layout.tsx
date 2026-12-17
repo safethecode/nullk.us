@@ -7,7 +7,7 @@ import "@/styles/globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://nullk.us"),
   title: "사이트 이전 안내 | nullk.us",
-  description: "이 사이트는 이전되었습니다. This site has moved.",
+  description: "이 사이트는 이전되었습니다. 방문해주셔서 감사합니다.",
   alternates: {
     canonical: "/",
   },
